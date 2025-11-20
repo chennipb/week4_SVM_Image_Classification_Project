@@ -1,0 +1,44 @@
+# Python compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE / Editor folders
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Model files
+models/*.pkl
+models/*.sav
+
+# Dataset (do not upload large images to GitHub)
+data/raw/
+data/interim/
+data/processed/
+
+# Figures
+figures/*.png
+figures/*.jpg
+
+# Logs
+logs/
+*.log
+
+# Cache
+*.cache
+.cache/
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+
+# Temporary files
+*.tmp
+*.swp
+*.bak
